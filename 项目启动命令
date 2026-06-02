@@ -1,0 +1,12 @@
+在项目根目录运行：
+./.venv/bin/python -m astrbot.cli run
+如果你先激活虚拟环境，也可以这样：
+source .venv/bin/activate
+python -m astrbot.cli run
+启动后访问：
+http://localhost:6185
+如果你要跑前端开发版 Dashboard，再单独执行：
+cd dashboard
+pnpm install
+pnpm dev
+默认地址是 http://localhost:3000。
